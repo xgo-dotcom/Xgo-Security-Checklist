@@ -15,10 +15,10 @@ network calls.
 - **21 checklist items in 5 groups** — Passwords (5), Two-factor
   authentication / 2FA (4), Backups (4), Updates (4), Public repos (4).
   Items are written for Joel's own projects, for example:
-  - Use a password manager; give GitHub, Gumroad and email their own
+  - Use a password manager; give GitHub, Stripe, PayPal, Instagram and email their own
     long, unique passwords; change any password that was ever shared,
     pasted or reused.
-  - Enable 2FA on GitHub, Gumroad and Google/Gmail; check the recovery
+  - Enable 2FA on GitHub, Stripe, PayPal, Instagram and Google/Gmail; check the recovery
     codes are saved somewhere safe.
   - Back up demo balances and project notes, back up the Xgo project
     files, and check a backup can actually be opened and restored.
@@ -27,8 +27,8 @@ network calls.
     browser extensions.
   - Review which GitHub repos are public and which are private; check
     no real passwords, keys or tokens are in any public repo; check
-    public READMEs do not promise live or real features; review Gumroad
-    listings and payouts.
+    public READMEs do not promise live or real features; review Stripe/PayPal payouts and Instagram posts; older Gumroad
+    listings stay unchanged until moelzy decides.
 - **Progress bar** — overall % complete and "X of 21 done", plus a
   per-group count (e.g. "1 of 5 done") and a mini progress bar under
   each group heading, and a short note that changes as you progress.
@@ -74,7 +74,7 @@ network calls.
   The same limits are listed on the page under "What this checklist
   cannot check".
 - It does not scan accounts, repos or devices, and it never connects
-  to GitHub, Gumroad or Google.
+  to GitHub, Stripe, PayPal, Instagram or Google.
 - Ticks live only in the browser they were made in; they do not sync
   to another device or browser, and clearing browser data clears them.
 
@@ -83,6 +83,7 @@ network calls.
 - `index.html` — the whole app (HTML, CSS, JavaScript)
 - `README.md` — this file
 
+Also included in this package: `.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `404.html` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODEOWNERS` · `CODE_OF_CONDUCT.md` · `CONTRIBUTING.md` · `LICENSE` · `PRIVACY.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` — support, privacy, security, licence and GitHub permission files where shown. Ask first / pull request only / only moelzy merges; never send passwords, card details or codes.
 
 ## Changelog
 
@@ -116,7 +117,7 @@ network calls.
 
 ### Milestone D — Consolidation (v100.0)
 - v100.0 (13 Dec 2026): Versioned storage — new key
-  `xgo_security_checklist_v100`, with one-time automatic migration
+  `xgo_security_checklist_v100`, with subscription automatic migration
   of ticks from the old `xgo_security_checklist_v1` key (old key
   removed after migration); "What this checklist cannot check"
   limits block added to the page; version bumped to v100.0 in the
@@ -148,7 +149,7 @@ network calls.
   footer, no external network references, print stylesheet and
   375px-class media query present, skip link and on-page honest-limits
   block present, tick → group mini-bar 20% and save under the v100
-  key, search ("gumroad", no-match message, clear restores all),
+  key, search ("stripe", no-match message, clear restores all),
   To-do / Done / All filters with `aria-pressed`, jump-to-next
   focuses the first unchecked item (and reports nothing left at
   100%), copy summary text (2 of 21, group counts, local-only),
@@ -164,11 +165,9 @@ network calls.
   implemented: navigation" in jsdom — in a real browser the file
   downloads normally; the exported blob itself was verified.
 
-Suggested price if listed on Gumroad: US$19, in line with Joel's
-affordable catalogue. Suggested GitHub repo (private, after approval):
-`Xgo-Security-Checklist`.
+Subscription: A$20/month via the official Stripe checkout in this package.
 
-Nothing has been published.
+Status (30 Dec 2026): part of the Xgo catalogue on GitHub (ask-first, permission-only; only moelzy merges). Subscription-only via Xgo Premium A$20/month at the official Stripe checkout in this package — no one-off sale. Local upgrades batch for moelzy's approval before pushing.
 
 ---
 © 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
@@ -190,3 +189,27 @@ Local upgrade to the Xgo new specifications; not published/pushed in this run. S
 - **How to use:** open `index.html` in a browser, use the left icon rail to jump between sections, and read the Help/limits note at the top. Run `node test.js` for the test suite.
 - **Guide/promo:** step-by-step guide (`guide.png`) and promo video (`promo.mp4`) are referenced where they exist in the GitHub package; they are not added locally in this run.
 - **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo (see `LICENSE`). Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo Security Checklist uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: An original interactive security checklist web app for Joel's own Xgo projects, inspired by the Threat….
